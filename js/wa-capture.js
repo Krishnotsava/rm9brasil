@@ -11,6 +11,8 @@
 
   var SERVICOS = ['Tráfego pago e mídia', 'Planejamento e estratégia de marketing', 'Posicionamento de marca e branding', 'Escala de e-commerce', 'Marketplaces e TikTok Shop', 'Geração de contatos comerciais', 'Site ou landing page', 'Visibilidade em IA (ChatGPT, Google IA)', 'Outro / ainda não sei'];
   var MAPA = [
+    [/rd-station/, 'Geração de contatos comerciais'],
+    [/tray|nuvemshop/, 'Escala de e-commerce'],
     [/tiktok|marketplace|live-commerce|shopee|afiliados|mercado-livre|upseller/, 'Marketplaces e TikTok Shop'],
     [/trafego|midia|automacao|ia-no-trafego/, 'Tráfego pago e mídia'],
     [/planejamento|consultoria|orcamento|sao-paulo/, 'Planejamento e estratégia de marketing'],
