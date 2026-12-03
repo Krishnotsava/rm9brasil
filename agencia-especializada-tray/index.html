@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=JetBrains+Mono:wght@300;400;500;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Syne:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="../css/studio-lux.css?v=20261111_v8">
-  <link rel="stylesheet" href="../css/home-clean.css?v=20261203_v19">
+  <link rel="stylesheet" href="../css/home-clean.css?v=20261203_v21">
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
@@ -455,8 +455,22 @@
         </div>
         </div><!-- /hero-split -->
 
-        <figure style="margin: 3rem 0 0; border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 16 / 9; background: #0b0d14;">
-          <img src="/assets/img/servicos/lojas-virtuais.jpg" alt="Agência especializada Tray | RM9Brasil" width="1600" height="900" fetchpriority="high" style="display: block; width: 100%; height: 100%; object-fit: cover;">
+        <figure class="sync-viz" data-sync-viz data-events="[{&quot;t&quot;: &quot;Novo pedido · Mercado Livre&quot;, &quot;n&quot;: 0, &quot;i&quot;: &quot;+&quot;}, {&quot;t&quot;: &quot;Venda na Shopee&quot;, &quot;n&quot;: 1, &quot;i&quot;: &quot;+&quot;}, {&quot;t&quot;: &quot;Estoque atualizado · Amazon&quot;, &quot;n&quot;: 2, &quot;i&quot;: &quot;✓&quot;}, {&quot;t&quot;: &quot;Novo pedido · Magalu&quot;, &quot;n&quot;: 3, &quot;i&quot;: &quot;+&quot;}, {&quot;t&quot;: &quot;Anúncio publicado na Shein&quot;, &quot;n&quot;: 4, &quot;i&quot;: &quot;↗&quot;}, {&quot;t&quot;: &quot;Novo pedido · Mercado Livre&quot;, &quot;n&quot;: 0, &quot;i&quot;: &quot;+&quot;}, {&quot;t&quot;: &quot;Venda na Temu&quot;, &quot;n&quot;: 5, &quot;i&quot;: &quot;+&quot;}]" role="img" aria-label="Ilustração: loja Tray integrada ao Mercado Livre, Shopee, Amazon, Magalu, Shein e Temu">
+          <svg class="sv-lines" aria-hidden="true"></svg>
+          <div class="sv-node" style="--x:16%;--y:20%;--mx:25%;--my:8%">Mercado Livre</div>
+          <div class="sv-node" style="--x:84%;--y:20%;--mx:75%;--my:8%">Shopee</div>
+          <div class="sv-node" style="--x:9%;--y:52%;--mx:25%;--my:21%">Amazon</div>
+          <div class="sv-node" style="--x:91%;--y:52%;--mx:75%;--my:21%">Magalu</div>
+          <div class="sv-node" style="--x:24%;--y:82%;--mx:25%;--my:76%">Shein</div>
+          <div class="sv-node" style="--x:76%;--y:82%;--mx:75%;--my:76%">Temu</div>
+          <div class="sv-hub">
+            <span class="sv-hub-k">SUA LOJA</span>
+            <strong>Tray</strong>
+            <div class="sv-hub-row"><span>Pedidos hoje</span><b data-sv-count="23" data-step="1" data-min="0" data-max="60">23</b></div>
+            <div class="sv-hub-row"><span>Estoque SKU 2087</span><b data-sv-count="57" data-step="-1" data-min="40" data-max="99">57</b></div>
+          </div>
+          <div class="sv-toast hide" aria-hidden="true"><i>✓</i><span></span></div>
+          <div class="sv-tag" aria-hidden="true">SINCRONIZANDO EM TEMPO REAL</div>
         </figure>
       </div>
     </section>
@@ -681,10 +695,16 @@
               </a>
             </div>
           </div>
-          <a href="/agencia-especializada-tray/" class="footer-selo" aria-label="RM9Brasil é parceiro certificado Tray Commerce">
-            <img src="/assets/img/selos/tray-parceiro-certificado.png" alt="Selo Parceiro Certificado Tray Commerce" width="64" height="56" loading="lazy" decoding="async">
-            <span class="footer-selo-txt"><small>Parceiro certificado</small>Tray Commerce</span>
-          </a>
+          <div class="footer-selos">
+            <a href="/agencia-especializada-tray/" class="footer-selo" aria-label="RM9Brasil é parceiro certificado Tray Commerce">
+              <img src="/assets/img/selos/tray-parceiro-certificado.png" alt="Selo Parceiro Certificado Tray Commerce" width="64" height="56" loading="lazy" decoding="async">
+              <span class="footer-selo-txt"><small>Parceiro certificado</small>Tray Commerce</span>
+            </a>
+            <a href="/agencia-especializada-nuvemshop/" class="footer-selo" aria-label="RM9Brasil é Nuvemshop Partner">
+              <img class="footer-selo-ico" src="/assets/img/selos/nuvemshop-partner-icone.png" alt="Selo Nuvemshop Partner" width="46" height="46" loading="lazy" decoding="async">
+              <span class="footer-selo-txt"><small>Parceiro oficial</small>Nuvemshop Partner</span>
+            </a>
+          </div>
         </div>
 
         <!-- COLUNA 2: O ARSENAL -->
@@ -894,6 +914,7 @@
     });
   </script>
   <script src="/js/lead-form.js?v=1" defer></script>
+  <script src="/js/sync-viz.js?v=1" defer></script>
   <script src="/js/wa-capture.js?v=2" defer></script>
 </body>
 </html>
