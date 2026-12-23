@@ -38,6 +38,7 @@ RewriteRule ^agencia-de-performance-em-curitiba(/.*)?$ https://rm9brasil.com.br/
 RewriteRule ^agencia-especializada-tray-commerce(/.*)?$ https://rm9brasil.com.br/agencia-especializada-tray/ [R=301,L]
 RewriteRule ^agencia-especializada-(em-ecommerce|em-seo-para-e-commerce)(/.*)?$ https://rm9brasil.com.br/lojas-virtuais/ [R=301,L]
 RewriteRule ^consultoria(\.html|/.*)?$ https://rm9brasil.com.br/consultoria-de-marketing/ [R=301,L]
+RewriteRule ^(videomaker|filmagem|filmmaker|drone|produtora-de-video)(-curitiba|-em-curitiba)?/?$ https://rm9brasil.com.br/filmagem-e-videomaker-curitiba/ [R=301,L]
 RewriteRule ^index_old_v1\.html$ https://rm9brasil.com.br/ [R=301,L]
 RewriteRule ^blog/(index\.html)?$ https://rm9brasil.com.br/blog.html [R=301,L]
 # Cópias duplicadas do site dentro de subpastas (conteúdo duplicado)
