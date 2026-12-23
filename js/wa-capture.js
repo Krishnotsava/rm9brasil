@@ -9,8 +9,9 @@
   // Páginas que não são de venda
   if (/^\/(trabalhe-conosco|fornecedores|pipeline|crm|admin|portal|triagem)/.test(path)) return;
 
-  var SERVICOS = ['Tráfego pago e mídia', 'Planejamento e estratégia de marketing', 'Posicionamento de marca e branding', 'Escala de e-commerce', 'Marketplaces e TikTok Shop', 'Geração de contatos comerciais', 'Site ou landing page', 'Visibilidade em IA (ChatGPT, Google IA)', 'Outro / ainda não sei'];
+  var SERVICOS = ['Tráfego pago e mídia', 'Planejamento e estratégia de marketing', 'Posicionamento de marca e branding', 'Escala de e-commerce', 'Marketplaces e TikTok Shop', 'Geração de contatos comerciais', 'Site ou landing page', 'Vídeo, filmagem e drone', 'Visibilidade em IA (ChatGPT, Google IA)', 'Outro / ainda não sei'];
   var MAPA = [
+    [/filmagem|videomaker|video/, 'Vídeo, filmagem e drone'],
     [/rd-station/, 'Geração de contatos comerciais'],
     [/tray|nuvemshop/, 'Escala de e-commerce'],
     [/tiktok|marketplace|live-commerce|shopee|afiliados|mercado-livre|upseller/, 'Marketplaces e TikTok Shop'],
